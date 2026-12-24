@@ -1,0 +1,6 @@
+{
+    "model": "Baseline CNN",
+    "test_loss": 0.24387308955192566,
+    "test_accuracy": 0.9231266379356384,
+    "test_accuracy_percentage": 92.31266379356384
+}

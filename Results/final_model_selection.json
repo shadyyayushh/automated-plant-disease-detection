@@ -1,0 +1,18 @@
+{
+    "project": "Automated Plant Disease Detection",
+    "selected_model": "Fine-Tuned EfficientNetB0",
+    "model_filename": "final_plant_disease_model.keras",
+    "number_of_classes": 15,
+    "image_size": [
+        224,
+        224
+    ],
+    "input_normalization": "Pixel values divided by 255; model includes internal Rescaling(255.0)",
+    "best_validation_accuracy": 0.9548,
+    "best_validation_loss": 0.13752,
+    "test_accuracy": 0.9557,
+    "test_loss": 0.134,
+    "macro_f1_score": 0.9476,
+    "weighted_f1_score": 0.956,
+    "selection_reason": "Highest test accuracy, lowest test loss, and highest macro and weighted F1-scores among the three evaluated models."
+}

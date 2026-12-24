@@ -1,0 +1,77 @@
+{
+    "Pepper__bell___Bacterial_spot": {
+        "display_name": "Pepper bell - Bacterial spot",
+        "description": "The model detected visual patterns associated with Pepper bell - Bacterial spot. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Pepper__bell___healthy": {
+        "display_name": "Pepper bell - healthy",
+        "description": "The model classified this leaf as belonging to a healthy plant category.",
+        "recommendation": "Continue regular plant monitoring and maintain appropriate watering, nutrition, and growing conditions."
+    },
+    "Potato___Early_blight": {
+        "display_name": "Potato - Early blight",
+        "description": "The model detected visual patterns associated with Potato - Early blight. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Potato___Late_blight": {
+        "display_name": "Potato - Late blight",
+        "description": "The model detected visual patterns associated with Potato - Late blight. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Potato___healthy": {
+        "display_name": "Potato - healthy",
+        "description": "The model classified this leaf as belonging to a healthy plant category.",
+        "recommendation": "Continue regular plant monitoring and maintain appropriate watering, nutrition, and growing conditions."
+    },
+    "Tomato_Bacterial_spot": {
+        "display_name": "Tomato Bacterial spot",
+        "description": "The model detected visual patterns associated with Tomato Bacterial spot. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_Early_blight": {
+        "display_name": "Tomato Early blight",
+        "description": "The model detected visual patterns associated with Tomato Early blight. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_Late_blight": {
+        "display_name": "Tomato Late blight",
+        "description": "The model detected visual patterns associated with Tomato Late blight. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_Leaf_Mold": {
+        "display_name": "Tomato Leaf Mold",
+        "description": "The model detected visual patterns associated with Tomato Leaf Mold. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_Septoria_leaf_spot": {
+        "display_name": "Tomato Septoria leaf spot",
+        "description": "The model detected visual patterns associated with Tomato Septoria leaf spot. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+        "display_name": "Tomato Spider mites Two spotted spider mite",
+        "description": "The model detected visual patterns associated with Tomato Spider mites Two spotted spider mite. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato__Target_Spot": {
+        "display_name": "Tomato Target Spot",
+        "description": "The model detected visual patterns associated with Tomato Target Spot. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+        "display_name": "Tomato Tomato YellowLeaf Curl Virus",
+        "description": "The model detected visual patterns associated with Tomato Tomato YellowLeaf Curl Virus. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato__Tomato_mosaic_virus": {
+        "display_name": "Tomato Tomato mosaic virus",
+        "description": "The model detected visual patterns associated with Tomato Tomato mosaic virus. This is an AI-generated prediction, not a confirmed plant disease diagnosis.",
+        "recommendation": "Inspect the plant carefully, monitor affected leaves, and seek advice from an agricultural expert or local plant pathology specialist before choosing treatment."
+    },
+    "Tomato_healthy": {
+        "display_name": "Tomato healthy",
+        "description": "The model classified this leaf as belonging to a healthy plant category.",
+        "recommendation": "Continue regular plant monitoring and maintain appropriate watering, nutrition, and growing conditions."
+    }
+}

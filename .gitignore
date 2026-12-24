@@ -1,0 +1,41 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Dataset
+Dataset/
+
+# TensorFlow temporary files
+*.h5
+
+# Intermediate training models
+Models/best_baseline_cnn.keras
+Models/best_efficientnetb0.keras
+Models/best_efficientnetb0_finetuned.keras

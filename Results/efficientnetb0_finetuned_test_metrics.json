@@ -1,0 +1,9 @@
+{
+    "model": "EfficientNetB0 Fine-Tuned",
+    "test_samples": 3096,
+    "test_loss": 0.13403233885765076,
+    "test_accuracy": 0.9557493329048157,
+    "test_accuracy_percentage": 95.57493329048157,
+    "best_validation_accuracy": 0.9547803401947021,
+    "best_validation_loss": 0.1375233680009842
+}

@@ -1,0 +1,13 @@
+{
+    "image_size": [
+        224,
+        224
+    ],
+    "color_mode": "RGB",
+    "normalization": "pixel_value / 255.0",
+    "normalization_range": [
+        0,
+        1
+    ],
+    "seed": 42
+}

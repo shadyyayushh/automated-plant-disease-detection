@@ -1,0 +1,16 @@
+Class,Testing,Training,Validation
+Pepper__bell___Bacterial_spot,149,698,150
+Pepper__bell___healthy,221,1035,222
+Potato___Early_blight,150,700,150
+Potato___Late_blight,150,700,150
+Potato___healthy,23,106,23
+Tomato_Bacterial_spot,319,1489,319
+Tomato_Early_blight,150,700,150
+Tomato_Late_blight,287,1336,286
+Tomato_Leaf_Mold,143,666,143
+Tomato_Septoria_leaf_spot,266,1240,265
+Tomato_Spider_mites_Two_spotted_spider_mite,252,1173,251
+Tomato__Target_Spot,210,983,211
+Tomato__Tomato_YellowLeaf__Curl_Virus,482,2245,481
+Tomato__Tomato_mosaic_virus,56,261,56
+Tomato_healthy,238,1114,239
