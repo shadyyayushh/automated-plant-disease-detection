@@ -4,7 +4,7 @@ An AI-powered plant disease detection system built using Deep Learning and a fin
 
 ## 🚀 Live Demo
 
-**[Try Flora AI](https://flora-ai-plant-disease.streamlit.app/)**
+**[Try Flora AI]([https://flora-ai-plant-disease.streamlit.app/](https://flora-ai-plant-disease.streamlit.app/))**
 
 ## 📊 Model Performance
 
