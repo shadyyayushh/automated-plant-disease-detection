@@ -4,7 +4,7 @@ An AI-powered plant disease detection system built using Deep Learning and a fin
 
 ## 🚀 Live Demo
 
-**[Try Flora AI]([https://flora-ai-plant-disease.streamlit.app/](https://flora-ai-plant-disease.streamlit.app/))**
+**[Try Flora AI](https://flora-ai-plant-disease.streamlit.app/)**
 
 ## 📊 Model Performance
 
@@ -136,7 +136,7 @@ Predictions are AI-generated and intended for educational and informational purp
 B.Tech — Computer Science and Engineering (AI & ML)
 
 - **GitHub:** [shadyyayushh](https://github.com/shadyyayushh)
-- **Project Repository:** [Automated Plant Disease Detection]([https://github.com/shadyyayushh/automated-plant-disease-detection](https://github.com/shadyyayushh/automated-plant-disease-detection))
+- **Project Repository:** [Automated Plant Disease Detection](https://github.com/shadyyayushh/automated-plant-disease-detection)
 - **Live Application:** [Flora AI](https://flora-ai-plant-disease.streamlit.app/)
 
 ---
